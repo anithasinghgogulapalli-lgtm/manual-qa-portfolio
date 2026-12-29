@@ -1,26 +1,17 @@
 # Anitha Bai Gogulapalli | Manual QA Portfolio
 
-A beginner-friendly QA practice project covering login validation, test cases and reported game-testing observations.
+Entry-level manual software testing practice covering login validation and reported game-testing observations.
 
-## Run the demo
+## Portfolio contents
 
-Open `index.html` in a browser. Use the fictional demo accounts shown on the page. This is a local learning demo and must not be used for real authentication.
+- [Login test cases](test-cases.csv) — 12 planned scenarios covering valid and invalid inputs, required fields and account states.
+- [Manual testing checklist](manual-testing-checklist.md) — a reusable checklist for reviewing a login screen.
+- [Bug reports](bug-reports/) — two Quest Quest observations documented during institute practice. Both need verification.
 
-## Run the checks
+## Testing approach
 
-With Node.js 18 or newer:
+Review requirements, identify positive and negative scenarios, record steps and expected results, then execute cases and document actual results. Report reproducible defects with evidence and retest fixes when available.
 
-```sh
-node --test tests/auth.test.js
-```
+## Scope and limitations
 
-The 12 automated checks cover validation logic. They do not verify browser interaction. The CSV records UI execution as not run.
-
-## Contents
-
-- `src/auth.js` — demo validation logic
-- `tests/` — test data, automated checks and CSV export script
-- `test-cases.csv` — test case worksheet
-- `bug-reports/` — two reported Quest Quest observations, with verification notes
-
-The game observations were recorded during institute practice. They remain unconfirmed and no developer acceptance is claimed. Screenshots are excluded from this public copy.
+The login cases and checklist are practice test designs. Execution is marked as not run where no result is recorded. Game observations are unconfirmed and no developer acceptance is claimed.
